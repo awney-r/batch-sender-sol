@@ -34,6 +34,7 @@ quadratically with batch size; the ceiling defaults to 200 and the owner can ret
 
 - A recipient whose fallback consumes more than 2300 gas makes the batch revert.
 - Contract recipients with expensive receive hooks can price out valid batches.
+- The duplicate scan is quadratic; see `docs/integration-notes.md` for sizing guidance.
 - The owner can pause disbursement and change the ceiling, but cannot move funds that
   are already inside a settling transaction.
 
